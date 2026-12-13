@@ -1,0 +1,11 @@
+# Illustrative YAML host maps to Maybe DurableOptions. No implicit activation.
+nodeManagerDurable:
+  # Supply immutable CI build identity (including machine reactions/codecs).
+  implementationId: REPLACE_WITH_IMMUTABLE_BUILD_ID
+  pollMs: 100
+  workerLeaseSeconds: 30
+  runSeconds: 120
+  cleanupSeconds: 60
+  turnBudget: 96
+  leaseCapacity: 2
+  runsPerTick: 16

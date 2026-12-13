@@ -1,0 +1,6 @@
+[
+  {"scenario":"HappyPath"},
+  {"scenario":"AcquireLostCreated"},
+  {"scenario":"ReleaseLostStillPresent"},
+  {"scenario":"ProviderOutage"}
+]

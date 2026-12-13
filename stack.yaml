@@ -1,0 +1,10 @@
+snapshot:
+  url: https://raw.githubusercontent.com/commercialhaskell/stackage-snapshots/master/lts/24/65.yaml
+
+packages:
+  - .
+
+# extra-deps:
+
+# Control whether we use the GHC we find on the path
+system-ghc: true
